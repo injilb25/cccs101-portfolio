@@ -250,3 +250,32 @@ tbody th {
 .skip-link:focus {
     top: 1rem;
 }
+
+
+/* Reflections Page */
+.reflection-section {
+    margin-bottom: 2rem;
+}
+
+.reflection-card {
+    background-color: var(--color-surface, #ffffff);
+    border: 1px solid var(--color-border, #e2e8f0);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin: 1.25rem 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.reflection-card h3 {
+    color: var(--color-primary, #1e3a8a);
+    margin-bottom: 0.75rem;
+}
+
+.reflection-card p {
+    line-height: 1.8;
+    margin-bottom: 0.75rem;
+}
+
+.reflection-card strong {
+    color: var(--color-dark, #0f172a);
+}

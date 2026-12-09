@@ -102,7 +102,58 @@
                         smaller steps makes calculations and decisions
                         easier to organize.
                     </p>
-                </article>
+                
+                    <details class="project-details">
+                        <summary><strong>View pseudocode</strong></summary>
+                        <pre><code>BEGIN MunicipalityWaterBilling
+    SET BASE_FEE = 120.00
+    SET SURCHARGE = 35.00
+
+    READ consumption
+    READ is_senior
+
+    SET tier1_charge = 0.00
+    SET tier2_charge = 0.00
+    SET tier3_charge = 0.00
+
+    IF consumption &gt; 35 THEN
+        SET tier3_charge = (consumption - 35) * 32.00
+        SET tier2_charge = 15 * 24.00
+        SET tier1_charge = 10 * 18.50
+    ELSE IF consumption &gt; 20 THEN
+        SET tier2_charge = (consumption - 20) * 24.00
+        SET tier1_charge = 10 * 18.50
+    ELSE IF consumption &gt; 10 THEN
+        SET tier1_charge = (consumption - 10) * 18.50
+    END IF
+
+    SET subtotal = BASE_FEE + tier1_charge + tier2_charge + tier3_charge
+
+    IF is_senior == TRUE THEN
+        SET discount = subtotal * 0.05
+    ELSE
+        SET discount = 0.00
+    END IF
+
+    SET total_bill = (subtotal - discount) + SURCHARGE
+    PRINT "Total Amount Due: PHP ", total_bill
+END</code></pre>
+                    </details>
+                    <details class="project-details">
+                        <summary><strong>View desk-check trace table</strong></summary>
+                        <div class="table-wrap" role="region" aria-label="Water billing desk-check trace table" tabindex="0">
+                            <table>
+                                <thead><tr><th>Test Case</th><th>Consumption</th><th>Senior?</th><th>Base Fee</th><th>Tier 1</th><th>Tier 2</th><th>Tier 3</th><th>Subtotal</th><th>Discount</th><th>Surcharge</th><th>Total Bill</th></tr></thead>
+                                <tbody>
+                                    <tr><td>A</td><td>8 m³</td><td>FALSE</td><td>120.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>120.00</td><td>0.00</td><td>35.00</td><td>155.00</td></tr>
+                                    <tr><td>B</td><td>28 m³</td><td>TRUE</td><td>120.00</td><td>185.00</td><td>192.00</td><td>0.00</td><td>497.00</td><td>24.85</td><td>35.00</td><td>507.15</td></tr>
+                                    <tr><td>C</td><td>42 m³</td><td>FALSE</td><td>120.00</td><td>185.00</td><td>360.00</td><td>224.00</td><td>889.00</td><td>0.00</td><td>35.00</td><td>924.00</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p><small>Note: The submitted calculation breakdown writes 487 × 5% = 24.85 for Test Case B, but the trace table subtotal is PHP 497.00. The displayed discount and final total are preserved from the submitted trace table.</small></p>
+                    </details>
+</article>
 
 
                 <!-- LATIN HONORS -->
@@ -141,7 +192,54 @@
                         statements help a program evaluate several
                         requirements before reaching a result.
                     </p>
-                </article>
+                
+                    <details class="project-details">
+                        <summary><strong>View pseudocode</strong></summary>
+                        <pre><code>BEGIN AcademicStandingChecker
+    INPUT student_name
+    INPUT gwa
+    INPUT credit_units
+    INPUT failing_count
+    INPUT has_violation
+
+    IF gwa &gt; 3.00 OR failing_count &gt; 0 THEN
+        academic_standing = "Disqualified / Non-Graduating"
+    ELSE
+        IF has_violation == FALSE THEN
+            IF gwa &gt;= 1.00 AND gwa &lt;= 1.20 THEN
+                academic_standing = "Summa Cum Laude"
+            ELSE IF gwa &gt;= 1.21 AND gwa &lt;= 1.45 THEN
+                academic_standing = "Magna Cum Laude"
+            ELSE IF gwa &gt;= 1.46 AND gwa &lt;= 1.75 THEN
+                academic_standing = "Cum Laude"
+            ELSE IF gwa &gt;= 1.76 AND gwa &lt;= 2.00 THEN
+                academic_standing = "Academic Distinction"
+            ELSE
+                academic_standing = "Regular Graduation"
+            END IF
+        ELSE
+            academic_standing = "Regular Graduation"
+        END IF
+    END IF
+
+    OUTPUT "Student Name: ", student_name
+    OUTPUT "Academic Standing: ", academic_standing
+END</code></pre>
+                    </details>
+                    <details class="project-details">
+                        <summary><strong>View academic standing trace table</strong></summary>
+                        <div class="table-wrap" role="region" aria-label="Latin honors trace table" tabindex="0">
+                            <table>
+                                <thead><tr><th>Student</th><th>GWA</th><th>Credit Units</th><th>Failing Count</th><th>Violation</th><th>Condition</th><th>Academic Standing</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Angel</td><td>1.15</td><td>120</td><td>0</td><td>FALSE</td><td>Clean record; GWA 1.00–1.20</td><td>Summa Cum Laude</td></tr>
+                                    <tr><td>Rex</td><td>1.60</td><td>120</td><td>0</td><td>FALSE</td><td>Clean record; GWA 1.46–1.75</td><td>Cum Laude</td></tr>
+                                    <tr><td>Mcroy</td><td>2.50</td><td>120</td><td>0</td><td>TRUE</td><td>Has violation; GWA 2.01–3.00</td><td>Regular Graduation</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </details>
+</article>
 
 
                 <!-- WATER LEVEL -->
@@ -180,53 +278,74 @@
                         accumulated values can be used to monitor
                         changing data.
                     </p>
-                </article>
-
-
-                <!-- PSEUDOCODE -->
-                <article class="card">
-                    <h3>4. Water Billing Algorithm</h3>
-
-                    <p class="artifact-meta">
-                        <strong>Source Activity:</strong> Learning Task 2 –
-                        Problem 1 |
-                        <strong>Type:</strong> Pseudocode |
-                        <strong>Skills:</strong> Algorithm writing,
-                        sequencing, and problem decomposition
-                    </p>
-
-                    <figure>
+                
+                    <details class="project-details">
+                        <summary><strong>View standard pseudocode</strong></summary>
                         <pre><code>BEGIN
-    INPUT consumption
-    INPUT senior_status
+    SET total = 0
+    SET peak = 0
+    SET criticalHours = 0
+    SET previousH = 0
 
-    CALCULATE water_bill
-        BASED ON consumption
+    FOR t = 1 TO 12
+        INPUT H
+        total = total + H
 
-    IF senior_status is TRUE THEN
-        APPLY senior_discount
-    END IF
+        IF H &gt; peak THEN
+            peak = H
+        END IF
 
-    DISPLAY final_water_bill
+        IF t &gt; 1 THEN
+            riseRate = H - previousH
+        ELSE
+            riseRate = 0
+        END IF
+
+        IF H &lt; 3.0 THEN
+            DISPLAY "STATUS: NORMAL (Green Light)"
+        ELSE IF H &lt; 5.0 THEN
+            DISPLAY "STATUS: ALERT (Yellow Light)"
+            DISPLAY "Hourly Rise Rate: ", riseRate
+        ELSE IF H &lt; 7.0 THEN
+            DISPLAY "STATUS: PRE-EVACUATION (Orange Light)"
+            DISPLAY "Sound pulsed warning siren"
+        ELSE
+            DISPLAY "STATUS: CRITICAL EVACUATION (Red Light)"
+            DISPLAY "Trigger continuous siren"
+            DISPLAY "Send SMS emergency broadcast"
+            criticalHours = criticalHours + 1
+        END IF
+
+        previousH = H
+    END FOR
+
+    average = total / 12
+    DISPLAY "Peak Water Level: ", peak, " meters"
+    DISPLAY "Average Water Level: ", average, " meters"
+    DISPLAY "Total Critical Hours: ", criticalHours
 END</code></pre>
-                        <figcaption>
-                            Simplified outline of the water billing algorithm.
-                        </figcaption>
-                    </figure>
+                    </details>
+                    <details class="project-details">
+                        <summary><strong>View trace table</strong></summary>
+                        <div class="table-wrap" role="region" aria-label="Water level trace table" tabindex="0">
+                            <table>
+                                <thead><tr><th>Hour</th><th>Water Level</th><th>Status</th><th>Rise Rate</th><th>Total</th><th>Peak</th><th>Critical Hours</th></tr></thead>
+                                <tbody>
+                                    <tr><td>1</td><td>2.5 m</td><td>Normal</td><td>0.0 m</td><td>2.5 m</td><td>2.5 m</td><td>0</td></tr>
+                                    <tr><td>2</td><td>3.5 m</td><td>Alert</td><td>1.0 m</td><td>6.0 m</td><td>3.5 m</td><td>0</td></tr>
+                                    <tr><td>3</td><td>4.4 m</td><td>Alert</td><td>0.7 m</td><td>10.2 m</td><td>4.2 m*</td><td>0</td></tr>
+                                    <tr><td>4</td><td>5.4 m</td><td>Pre-Evacuation</td><td>1.2 m</td><td>15.6 m</td><td>5.4 m</td><td>0</td></tr>
+                                    <tr><td>5</td><td>6.8 m</td><td>Pre-Evacuation</td><td>1.4 m</td><td>22.4 m</td><td>6.8 m</td><td>0</td></tr>
+                                    <tr><td>6</td><td>7.2 m</td><td>Critical Evacuation</td><td>0.4 m</td><td>29.6 m</td><td>7.2 m</td><td>1</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p><small>*The submitted trace table shows 4.2 m as the peak at hour 3, although the hour 3 reading is 4.4 m. This value is kept as written in the submitted document for checking.</small></p>
+                        <p><small>The submitted trace table contains six hourly rows; the pseudocode processes twelve readings.</small></p>
+                    </details>
+</article>
 
-                    <p>
-                        <strong>What I did:</strong>
-                        I organized the main steps of the water billing
-                        problem into a readable algorithm outline.
-                    </p>
 
-                    <p>
-                        <strong>What I learned:</strong>
-                        I learned that pseudocode helps explain the
-                        sequence and logic of a solution before
-                        translating it into a programming language.
-                    </p>
-                </article>
 
             </div>
         </section>
@@ -487,7 +606,10 @@ END</code></pre>
                         file organization, Git, and GitHub help
                         build and publish a website.
                     </p>
-                </article>
+                
+                    <p><strong>GitHub Repository:</strong> <a href="https://github.com/injilb25/cccs101-portfolio" target="_blank" rel="noopener noreferrer">View my repository</a></p>
+                    <p><strong>Published Website:</strong> <a href="https://injilb25.github.io/cccs101-portfolio/" target="_blank" rel="noopener noreferrer">View my E-Portfolio</a></p>
+</article>
 
             </div>
         </section>

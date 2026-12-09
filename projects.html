@@ -1,81 +1,528 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My CCCS 101 laboratory projects, computational thinking activities, and web portfolio development.">
     <title>Projects | CCCS 101 Student Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+
+    <!-- HEADER AND NAVIGATION -->
     <header class="site-header">
         <div class="logo">
             <a href="index.html">CCCS 101 Portfolio</a>
         </div>
-        
-    <nav class="main-nav" aria-label="Main Navigation">
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
-        <li><a href="domains.html">Domains</a></li>
-        <li><a href="reflections.html">Reflection</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
+
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li>
+                    <a href="projects.html" class="active" aria-current="page">
+                        Projects
+                    </a>
+                </li>
+                <li><a href="domains.html">Domains</a></li>
+                <li><a href="reflections.html">Reflection</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main class="container">
-        <section class="hero-section">
-            <h1>Laboratory Projects</h1>
-            <p class="subtitle">Selected artifacts from CCCS 101: Introduction to Computing</p>
+
+        <!-- INTRODUCTION -->
+        <section class="hero-section" aria-labelledby="page-title">
+            <h1 id="page-title">My Laboratory Projects</h1>
+
+            <p class="subtitle">
+                This page presents my learning activities, computational
+                thinking outputs, and web development work in CCCS 101:
+                Introduction to Computing. It includes my actual
+                laboratory outputs and selected lesson-based learning
+                artifacts from the course.
+            </p>
         </section>
 
-        <section id="computational-thinking" class="project-group">
-            <h2>Computational Thinking</h2>
+
+        <!-- COMPUTATIONAL THINKING -->
+        <section id="computational-thinking"
+                 class="project-group"
+                 aria-labelledby="computational-title">
+
+            <h2 id="computational-title">Computational Thinking</h2>
+
+            <p>
+                These activities demonstrate how I applied computational
+                thinking to solve problems through decomposition,
+                abstraction, pattern recognition, algorithms, pseudocode,
+                flowcharts, and desk checking.
+            </p>
+
             <div class="cards-grid">
+
+                <!-- WATER BILLING -->
                 <article class="card">
-                    <h3>Payroll Computation Flowchart</h3>
-                    <p>An ISO-standard flowchart and matching pseudocode that compute gross pay, deductions, and net pay for an employee.</p>
+                    <h3>1. Municipality Water Billing System</h3>
+
+                    <p class="artifact-meta">
+                        <strong>Source Activity:</strong> Learning Task 2 –
+                        Problem 1 |
+                        <strong>Type:</strong> Flowchart |
+                        <strong>Skills:</strong> Algorithm design,
+                        computation, and decision-making
+                    </p>
+
+                    <figure>
+                        <img src="assets/images/water-billing-flowchart.png"
+                             alt="Flowchart showing the steps for calculating a municipality water bill"
+                             width="1200"
+                             height="1698"
+                             loading="lazy">
+                        <figcaption>
+                            Municipality Water Billing System flowchart.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I designed a flowchart that organizes the steps
+                        for calculating a water bill based on consumption
+                        and applicable conditions.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned that breaking a billing problem into
+                        smaller steps makes calculations and decisions
+                        easier to organize.
+                    </p>
                 </article>
+
+
+                <!-- LATIN HONORS -->
                 <article class="card">
-                    <h3>ATM Withdrawal Algorithm</h3>
-                    <p>A decision-heavy flowchart that validates a PIN, checks the balance, and dispenses cash only when every condition passes.</p>
+                    <h3>2. Student Latin Honors Eligibility Checker</h3>
+
+                    <p class="artifact-meta">
+                        <strong>Source Activity:</strong> Learning Task 2 –
+                        Problem 2 |
+                        <strong>Type:</strong> Flowchart |
+                        <strong>Skills:</strong> Logical reasoning,
+                        conditions, and classification
+                    </p>
+
+                    <figure>
+                        <img src="assets/images/latin-honors-flowchart.png"
+                             alt="Flowchart showing the process for checking student Latin honors eligibility"
+                             width="1200"
+                             height="1698"
+                             loading="lazy">
+                        <figcaption>
+                            Student Latin Honors Eligibility Checker flowchart.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I created a flowchart that evaluates student
+                        information and checks the conditions for
+                        Latin honors eligibility.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned how logical operators and conditional
+                        statements help a program evaluate several
+                        requirements before reaching a result.
+                    </p>
                 </article>
+
+
+                <!-- WATER LEVEL -->
+                <article class="card">
+                    <h3>3. 12-Hour Water Level Warning System</h3>
+
+                    <p class="artifact-meta">
+                        <strong>Source Activity:</strong> Learning Task 2 –
+                        Problem 3 |
+                        <strong>Type:</strong> Flowchart |
+                        <strong>Skills:</strong> Looping, monitoring,
+                        and decision-making
+                    </p>
+
+                    <figure>
+                        <img src="assets/images/water-level-flowchart.png"
+                             alt="Flowchart showing the twelve-hour water level monitoring and warning process"
+                             width="1200"
+                             height="1698"
+                             loading="lazy">
+                        <figcaption>
+                            12-Hour Water Level Warning System flowchart.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I developed a flowchart for processing twelve
+                        hourly water-level readings and identifying
+                        warning conditions using given thresholds.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned how repetition, conditions, and
+                        accumulated values can be used to monitor
+                        changing data.
+                    </p>
+                </article>
+
+
+                <!-- PSEUDOCODE -->
+                <article class="card">
+                    <h3>4. Water Billing Algorithm</h3>
+
+                    <p class="artifact-meta">
+                        <strong>Source Activity:</strong> Learning Task 2 –
+                        Problem 1 |
+                        <strong>Type:</strong> Pseudocode |
+                        <strong>Skills:</strong> Algorithm writing,
+                        sequencing, and problem decomposition
+                    </p>
+
+                    <figure>
+                        <pre><code>BEGIN
+    INPUT consumption
+    INPUT senior_status
+
+    CALCULATE water_bill
+        BASED ON consumption
+
+    IF senior_status is TRUE THEN
+        APPLY senior_discount
+    END IF
+
+    DISPLAY final_water_bill
+END</code></pre>
+                        <figcaption>
+                            Simplified outline of the water billing algorithm.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I organized the main steps of the water billing
+                        problem into a readable algorithm outline.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned that pseudocode helps explain the
+                        sequence and logic of a solution before
+                        translating it into a programming language.
+                    </p>
+                </article>
+
             </div>
         </section>
 
-        <section id="systems-cli" class="project-group">
-            <h2>Computer Systems &amp; CLI</h2>
+
+        <!-- SYSTEMS AND CLI -->
+        <section id="systems-cli"
+                 class="project-group"
+                 aria-labelledby="systems-title">
+
+            <h2 id="systems-title">Systems &amp; CLI</h2>
+
+            <p>
+                This section presents systems-related concepts from
+                Learning Task 1. The evidence below is based on my
+                submitted coursework and lesson understanding. No
+                separate command-line practical activity was assigned.
+            </p>
+
             <div class="cards-grid">
+
+                <!-- HARDWARE GENERATIONS -->
                 <article class="card">
-                    <h3>Number Systems Worksheet</h3>
-                    <p>Step-by-step conversions between binary, decimal, and hexadecimal, including two's complement signed values.</p>
+                    <h3>1. Five Generations of Computer Hardware</h3>
+
+                    <p class="artifact-meta">
+                        <strong>Source Activity:</strong> Learning Task 1 –
+                        Foundations of Computing |
+                        <strong>Type:</strong> Written coursework |
+                        <strong>Skills:</strong> Research, comparison,
+                        and historical analysis
+                    </p>
+
+                    <figure>
+                        <ul>
+                            <li>First Generation – Vacuum Tubes</li>
+                            <li>Second Generation – Transistors</li>
+                            <li>Third Generation – Integrated Circuits</li>
+                            <li>Fourth Generation – Microprocessors</li>
+                            <li>Fifth Generation – Advanced computing developments</li>
+                        </ul>
+                        <figcaption>
+                            Summary of the five generations of computer hardware.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I studied and organized the development of
+                        computer hardware across five generations
+                        as part of my computing coursework.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned how computer technology developed
+                        from large early machines to more advanced
+                        and compact systems.
+                    </p>
                 </article>
+
+
+                <!-- MOORE'S LAW -->
                 <article class="card">
-                    <h3>Linux File Management Log</h3>
-                    <p>A terminal session that builds a directory tree with <code>mkdir</code>, <code>cd</code>, <code>cp</code>, and <code>mv</code> using absolute and relative paths.</p>
+                    <h3>2. Moore's Law and Integrated Circuits</h3>
+
+                    <p class="artifact-meta">
+                        <strong>Source Activity:</strong> Learning Task 1 –
+                        Foundations of Computing |
+                        <strong>Type:</strong> Lesson analysis and reflection |
+                        <strong>Skills:</strong> Concept understanding
+                        and critical thinking
+                    </p>
+
+                    <figure>
+                        <ul>
+                            <li>Moore's Law</li>
+                            <li>Very Large-Scale Integration (VLSI)</li>
+                            <li>Ultra Large-Scale Integration (ULSI)</li>
+                            <li>Development of increasingly capable hardware</li>
+                        </ul>
+                        <figcaption>
+                            Key concepts related to the development
+                            of computer hardware.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I studied Moore's Law and the role of VLSI
+                        and ULSI in the development of computer
+                        hardware.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned how advances in integrated circuit
+                        technology contribute to improvements in
+                        computing devices.
+                    </p>
                 </article>
+
             </div>
         </section>
 
-        <section id="networking-security" class="project-group">
-            <h2>Networks &amp; Security</h2>
+
+        <!-- NETWORKING AND SECURITY -->
+        <section id="networking-security"
+                 class="project-group"
+                 aria-labelledby="networking-title">
+
+            <h2 id="networking-title">Networking &amp; Security</h2>
+
+            <p>
+                The following artifacts summarize concepts discussed
+                in the Weeks 7–8 lessons on computer networks,
+                web basics, and cybersecurity essentials. They are
+                lesson-based learning evidence, not practical
+                laboratory activities.
+            </p>
+
             <div class="cards-grid">
+
+                <!-- NETWORK FUNDAMENTALS -->
                 <article class="card">
-                    <h3>DNS Resolution Trace</h3>
-                    <p>A labeled walkthrough of how a browser resolves a domain name through the resolver, root, TLD, and authoritative servers.</p>
+                    <h3>1. Computer Networks and Web Communication</h3>
+
+                    <p class="artifact-meta">
+                        <strong>Source Activity:</strong> Weeks 7–8 –
+                        Introduction to Computer Networks and Web Basics |
+                        <strong>Type:</strong> Lesson-based summary |
+                        <strong>Skills:</strong> Understanding network
+                        concepts and communication
+                    </p>
+
+                    <figure>
+                        <ul>
+                            <li>Network scales and topologies</li>
+                            <li>Transmission media and networking devices</li>
+                            <li>TCP/IP layered architecture</li>
+                            <li>TCP and UDP</li>
+                            <li>IP addressing and DNS</li>
+                            <li>Client-server communication</li>
+                        </ul>
+                        <figcaption>
+                            Main concepts covered in the computer
+                            networking lessons.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I reviewed and organized the important topics
+                        about how computers connect and communicate
+                        through networks and the web.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned that network communication involves
+                        different protocols and services that help
+                        devices exchange information.
+                    </p>
                 </article>
+
+
+                <!-- CYBERSECURITY -->
                 <article class="card">
-                    <h3>Home Network Security Audit</h3>
-                    <p>A checklist applying the CIA triad and defense-in-depth to a typical home Wi-Fi network.</p>
+                    <h3>2. Cybersecurity Essentials</h3>
+
+                    <p class="artifact-meta">
+                        <strong>Source Activity:</strong> Weeks 7–8 –
+                        Cybersecurity Essentials |
+                        <strong>Type:</strong> Lesson-based summary |
+                        <strong>Skills:</strong> Security awareness,
+                        threat recognition, and digital responsibility
+                    </p>
+
+                    <figure>
+                        <ul>
+                            <li>Confidentiality, Integrity, and Availability (CIA Triad)</li>
+                            <li>Malware and common threat vectors</li>
+                            <li>Social engineering and phishing</li>
+                            <li>Symmetric and asymmetric cryptography</li>
+                            <li>Hashing and digital hygiene</li>
+                            <li>Defense-in-depth</li>
+                        </ul>
+                        <figcaption>
+                            Important cybersecurity concepts from
+                            the Weeks 7–8 lessons.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I reviewed the cybersecurity concepts and
+                        summarized common threats and basic ways
+                        to protect digital information.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned that protecting information requires
+                        confidentiality, integrity, availability,
+                        and responsible digital practices.
+                    </p>
                 </article>
+
             </div>
         </section>
+
+
+        <!-- WEB DEVELOPMENT -->
+        <section id="web-development"
+                 class="project-group"
+                 aria-labelledby="web-title">
+
+            <h2 id="web-title">Web Development</h2>
+
+            <div class="cards-grid">
+
+                <article class="card">
+                    <h3>CCCS 101 Personal Computing E-Portfolio</h3>
+
+                    <p class="artifact-meta">
+                        <strong>Source Activity:</strong> CCCS 101
+                        E-Portfolio Project |
+                        <strong>Type:</strong> Multi-page website |
+                        <strong>Skills:</strong> HTML, CSS, organization,
+                        and version control
+                    </p>
+
+                    <figure>
+                        <ul>
+                            <li>Home page</li>
+                            <li>About page</li>
+                            <li>Projects page</li>
+                            <li>Computing Domains page</li>
+                            <li>Reflections page</li>
+                            <li>Contact page</li>
+                        </ul>
+                        <figcaption>
+                            Main pages included in my personal
+                            computing e-portfolio.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I developed a multi-page website using HTML5
+                        and external CSS to present my background,
+                        coursework, and learning experiences.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned how semantic HTML, CSS styling,
+                        file organization, Git, and GitHub help
+                        build and publish a website.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- LEARNING OUTCOMES -->
+        <section class="project-group"
+                 aria-labelledby="learning-summary-title">
+
+            <h2 id="learning-summary-title">Learning Outcomes</h2>
+
+            <p>
+                Through these projects and lessons, I developed a
+                better understanding of computing concepts,
+                computational thinking, computer hardware,
+                networking, cybersecurity, and web development.
+                These learning experiences helped me improve my
+                logical thinking, problem-solving skills, and
+                confidence as a Computer Science student.
+            </p>
+        </section>
+
     </main>
 
+
+    <!-- FOOTER -->
     <footer class="site-footer">
-        <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
-        <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+        <p>
+            &copy; 2026 Angel Borromeo |
+            Camarines Sur Polytechnic Colleges,
+            Nabua, Camarines Sur.
+        </p>
+
+        <p>Built with Semantic HTML5 and External CSS.</p>
     </footer>
+
 </body>
 </html>

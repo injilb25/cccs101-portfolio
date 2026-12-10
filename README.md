@@ -32,6 +32,8 @@ Camarines Sur Polytechnic Colleges
 ## Copyright
 © 2026 Angel Borromeo. All rights reserved.
 
-## FINAL PROJECT VIDEO
+## PROJECT LINKS
 https://youtu.be/zk6vCkNVmeQ?si=tRygBDG2UxfjMGtW
 
+## GITHUB WEBSITE
+https://injilb25.github.io/cccs101-portfolio/

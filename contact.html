@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact| CCCS 101 Student Portfolio</title>
+    <title>Contact | CCCS 101 Student Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -27,14 +27,74 @@
         <section class="hero-section">
             <h1>Contact Me</h1>
             <p class="subtitle">Bachelor of Science in Computer Science | Camarines Sur Polytechnic Colleges</p>
-            <p>Thank you for visiting my portfolio! If you have question or feedback about my projects and activities,
-                feel free to contact me. </p>
-            <p>Email: angeborromeo@my.cspc.edu.ph </p> 
+            <p>Thank you for visiting my student portfolio! If you have a question or feedback about my projects
+                and activities, feel free to explore my work and get in touch.</p>
+        </section>
+
+        <section class="project-group" aria-labelledby="student-info">
+            <h2 id="student-info" class="section-title">Student Information</h2>
+            <div class="table-wrap">
+                <table>
+                    <caption>Who I am</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Full Name</th>
+                            <td>Angel B. Borromeo</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Program</th>
+                            <td>Bachelor of Science in Computer Science</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Institution</th>
+                            <td>Camarines Sur Polytechnic Colleges</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Address</th>
+                            <td>San Juan, Bato, Camarines Sur</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="project-group" aria-labelledby="get-in-touch">
+            <h2 id="get-in-touch" class="section-title">Get in Touch</h2>
+            <article class="card">
+                <form class="contact-form" action="mailto:angeborromeo@my.cspc.edu.ph" method="post" enctype="text/plain">
+                    <label for="name">Your name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Your email</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <button type="submit" class="form-btn">Send message</button>
+                    <p class="form-note">This website does not store your message. Sending opens your email app so you can send it directly to me.</p>
+                </form>
+            </article>
+        </section>
+
+        <section class="project-group" aria-labelledby="other-ways">
+            <h2 id="other-ways" class="section-title">Other Ways to Connect</h2>
+            <article class="card">
+                <h3>Email</h3>
+                <p>You may reach me through my email address.</p>
+                <a class="btn" href="mailto:angeborromeo@my.cspc.edu.ph">angeborromeo@my.cspc.edu.ph</a>
+            </article>
+        </section>
+
+        <section class="project-group" aria-labelledby="thank-you">
+            <h2 id="thank-you" class="section-title">Thank You!</h2>
+            <p>Thank you for taking the time to view my portfolio. This website represents my learning journey,
+                activities, projects, and growth as a Computer Science student.</p>
         </section>
     </main>
 
     <footer class="site-footer">
-        <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+        <p>&copy; 2026 Angel B. Borromeo | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
         <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
     </footer>
 </body>

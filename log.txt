@@ -1,4 +1,6 @@
-5bf34b5 (HEAD -> main, origin/main) revert: move evidence outside portfolio repository
+﻿cdaab5a (HEAD -> main) style: add header comment to stylesheet
+9933a2e docs: add usage notes to README
+5bf34b5 (origin/main) revert: move evidence outside portfolio repository
 9a9f004 docs: add portfolio evidence
 b63bf12 update: revise README
 f640f7d update: save latest changes
